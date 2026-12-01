@@ -142,3 +142,28 @@ body {
   color: var(--blue);
   cursor: pointer;
 }
+
+@media screen and (min-width: 768px) {
+  body {
+    background: url("../images/pattern-background-desktop.svg") no-repeat center
+      top hsl(225, 100%, 94%);
+    background-size: 100% auto;
+    padding: var(--large-sizing);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .card {
+    max-width: 400px;
+  }
+
+  .title {
+    margin-top: 32px;
+  }
+
+  .description {
+    margin: var(--small-sizing) var(--large-sizing) 0 var(--large-sizing);
+  }
+}
